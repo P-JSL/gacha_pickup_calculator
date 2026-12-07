@@ -11,7 +11,7 @@ categories = ["games", "science"]
 
 [dependencies]
 eframe = { version = "0.34.3", default-features = false, features = ["default_fonts", "glow", "x11", "wayland"] }
-egui_plot = "0.35.0"
+egui_plot = "0.39.0"
 image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
 sha2 = "0.10.9"
 
